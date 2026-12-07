@@ -1,0 +1,10 @@
+D:\Visual studio\RestaurantProxy\RestaurantProxy\bin\Debug\RestaurantProxy.exe.config
+D:\Visual studio\RestaurantProxy\RestaurantProxy\bin\Debug\RestaurantProxy.exe
+D:\Visual studio\RestaurantProxy\RestaurantProxy\bin\Debug\RestaurantProxy.pdb
+D:\Visual studio\RestaurantProxy\RestaurantProxy\obj\Debug\RestaurantProxy.csproj.AssemblyReference.cache
+D:\Visual studio\RestaurantProxy\RestaurantProxy\obj\Debug\RestaurantProxy.Form1.resources
+D:\Visual studio\RestaurantProxy\RestaurantProxy\obj\Debug\RestaurantProxy.Properties.Resources.resources
+D:\Visual studio\RestaurantProxy\RestaurantProxy\obj\Debug\RestaurantProxy.csproj.GenerateResource.cache
+D:\Visual studio\RestaurantProxy\RestaurantProxy\obj\Debug\RestaurantProxy.csproj.CoreCompileInputs.cache
+D:\Visual studio\RestaurantProxy\RestaurantProxy\obj\Debug\RestaurantProxy.exe
+D:\Visual studio\RestaurantProxy\RestaurantProxy\obj\Debug\RestaurantProxy.pdb
